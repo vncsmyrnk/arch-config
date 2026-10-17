@@ -45,6 +45,10 @@ config-core:
 config-etc:
 	ansible-playbook user.yml --tags "etc" $(if $(CI),,-K) $(EXTRA_VARS)
 
+.PHONY: config-pacman
+config-pacman:
+	ansible-playbook user.yml --tags "pacman" $(if $(CI),,-K) $(EXTRA_VARS)
+
 .PHONY: lint
 lint:
 	ansible-lint system.yml user.yml
