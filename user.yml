@@ -61,6 +61,7 @@
             age,
             bc,
             devtools,
+            pipewire-alsa,
           ]
         state: present
         update_cache: true
