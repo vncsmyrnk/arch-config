@@ -62,6 +62,7 @@
             bc,
             devtools,
             pipewire-alsa,
+            caddy,
           ]
         state: present
         update_cache: true
