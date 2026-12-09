@@ -29,8 +29,8 @@ system:
 .PHONY: install-aur
 install-aur: # Automating AUR packages installations is a security risk
 	yay -S \
-	google-chrome gnome-shell-extension-argos-git gnome-shell-extension-window-calls-git gwin-git \
-	shell-utils-git antigravity-cli ngrok stripe-cli downgrade python-plotext \
+	google-chrome gnome-shell-extension-argos-git gnome-shell-extension-window-calls-git \
+	ngrok stripe-cli downgrade python-plotext \
 	github-copilot-cli envycontrol google-cloud-sdk redis-cli claude-code
 
 .PHONY: config
