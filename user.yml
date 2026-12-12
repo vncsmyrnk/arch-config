@@ -173,6 +173,7 @@
             bats,
             gitleaks,
             slirp4netns,
+            opencode,
           ]
         state: present
         update_cache: true
